@@ -1,0 +1,30 @@
+# Variables de entorno — NUNCA commitear
+.env
+
+# Entorno virtual
+venv/
+.venv/
+env/
+
+# Datos crudos y procesados (pueden ser grandes)
+data/raw/
+data/processed/
+data/features/
+
+# Modelos entrenados
+models/*.pkl
+models/*.joblib
+models/.
+
+# Outputs y reportes generados
+outputs/
+reports/*.png
+reports/*.pdf
+
+# Jupyter
+.ipynb_checkpoints/
+*.pyc
+__pycache__/
+
+# macOS
+.DS_Store
