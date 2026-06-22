@@ -32,6 +32,12 @@ El proyecto predice el resultado de cualquier partido del Mundial FIFA 2026 entr
 
 El sistema tiene dos notebooks separados: uno de **entrenamiento** (se ejecuta una vez antes del torneo) y uno de **Pruebas** (se usa durante el Mundial para registrar resultados y predecir los próximos partidos).
 
+#### Ejemplo de predicción Argentina - Austria
+![Ejemplo de predicción Argentina - Austria](img/pred_Argentina_Austria.png)
+
+#### Ejemplo posibles candidatos al título (Ajustado al día 21/06/2026)
+![Ejemplo posibles candidatos al título (Ajustado al día 21/06/2026)](img/pred_mundial.png)
+
 ---
 
 ## 2. Cómo fue construido
@@ -387,8 +393,8 @@ Este proyecto implementa un sistema completo de predicción de fútbol internaci
 
 ### Contacto
 
-**[Joaquin](https://www.linkedin.com/in/joaquinrodriguez-dev/)**
+**[Joaquin Rodriguez](https://www.linkedin.com/in/joaquinrodriguez-dev/)**
+
 Proyecto de Data Science — Mundial FIFA 2026
-Mendoza, Argentina
 
 > Si encontrás un bug o querés contribuir, abrí un issue o un pull request en el repositorio.
